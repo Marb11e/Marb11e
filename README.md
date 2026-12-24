@@ -11,6 +11,6 @@ I build interfaces for construction monitoring and tools for checking BIM quanti
 | [件件有你](https://github.com/Marb11e/campus-delivery) | 选择驿站、校验取件信息并预览路线 | [路线测试](https://github.com/Marb11e/campus-delivery/blob/main/test/route.test.mjs) |
 | [超级大咖](https://github.com/Marb11e/coffee-community) | 从社区列表进入帖子详情和评论 | [接口测试](https://github.com/Marb11e/coffee-community/blob/main/test/community.test.mjs) |
 
-[Portfolio PDF · 作品集](https://github.com/Marb11e/Marb11e/blob/main/docs/portfolio.pdf)　·　[Contact · 公开交流](https://github.com/Marb11e/Marb11e/issues/new)
+[Portfolio · 个人网页](https://marb11e.github.io/Marb11e/)　·　[作品集 PDF](https://marb11e.github.io/Marb11e/portfolio.pdf)　·　[Contact · 公开交流](https://github.com/Marb11e/Marb11e/issues/new)
 
 Each project includes screenshots, setup instructions and tests. Mobile screenshots use H5 builds with local examples. The construction dashboard simulates events, and the quantity audit uses exported report values.
