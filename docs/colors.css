@@ -1,0 +1,128 @@
+/* Apple Color · Graphite and Studio, with project-specific surfaces. */
+:root, [data-ac-mode="light"] {
+  --ac-canvas: #FFFFFF;
+  --ac-surface: #F4F5F7;
+  --ac-ink: #131418;
+  --ac-muted: #585E69;
+  --ac-line: #D2D5DC;
+  --ac-edge: #757981;
+  --ac-accent: #104BD8;
+  --ac-on-accent: #FFFFFF;
+  --ac-hover: #103FBD;
+  --ac-pressed: #0D329B;
+  --ac-tint: #E2EBFF;
+  --ac-focus: #104BD8;
+  --ac-link: #104BD8;
+  --ac-elevated: #FFFFFF;
+  --ac-secondary: #404650;
+  --ac-disabled: #626975;
+  --ac-selected: #E2EBFF;
+  --ac-success: #17633F;
+  --ac-warning: #844006;
+  --ac-error: #AB242B;
+  --fog: #F7F8FA;
+  --navy: #101C38;
+  --frame: #48607A;
+  --ac-twin: #31486A;
+  --ac-bim: #E2EBE6;
+  --ac-campus: #E1EBF2;
+  --ac-coffee: #F3E7D6;
+  --ac-orbit: #5940C2;
+  --ac-grove: #17633F;
+  --ac-atlas: #135B89;
+  --ac-crema: #9E4811;
+  color-scheme: light;
+  --bridge: url("bridge.webp");
+  --ac-shadow: 0 10px 25px #1724381a, 0 2px 4px #1724380d;
+  --scrim: #0a101e99;
+}
+@media (prefers-color-scheme: dark) {
+:root:not([data-ac-mode]) {
+  --ac-canvas: #090A0C;
+  --ac-surface: #191B20;
+  --ac-ink: #F8F8FA;
+  --ac-muted: #B3BBC7;
+  --ac-line: #37383D;
+  --ac-edge: #858894;
+  --ac-accent: #94B7FF;
+  --ac-on-accent: #091B3F;
+  --ac-hover: #AAC6FF;
+  --ac-pressed: #79A3FF;
+  --ac-tint: #243962;
+  --ac-focus: #94B7FF;
+  --ac-link: #94B7FF;
+  --ac-elevated: #24272F;
+  --ac-secondary: #C7CFDB;
+  --ac-disabled: #A0A8B6;
+  --ac-selected: #243962;
+  --ac-success: #79DF9F;
+  --ac-warning: #FFC487;
+  --ac-error: #FF9C9A;
+  --fog: #030D18;
+  --navy: #0C1529;
+  --frame: #4C6689;
+  --ac-twin: #252941;
+  --ac-bim: #21362F;
+  --ac-campus: #182D3B;
+  --ac-coffee: #3A2D23;
+  --ac-orbit: #B7AAFF;
+  --ac-grove: #79DF9F;
+  --ac-atlas: #82CDFF;
+  --ac-crema: #FFB677;
+  color-scheme: dark;
+  --bridge: url("bridge-night.webp");
+  --ac-shadow: 0 12px 30px #0004, 0 2px 5px #0002;
+  --scrim: #000b;
+}
+}
+[data-ac-mode="dark"] {
+  --ac-canvas: #090A0C;
+  --ac-surface: #191B20;
+  --ac-ink: #F8F8FA;
+  --ac-muted: #B3BBC7;
+  --ac-line: #37383D;
+  --ac-edge: #858894;
+  --ac-accent: #94B7FF;
+  --ac-on-accent: #091B3F;
+  --ac-hover: #AAC6FF;
+  --ac-pressed: #79A3FF;
+  --ac-tint: #243962;
+  --ac-focus: #94B7FF;
+  --ac-link: #94B7FF;
+  --ac-elevated: #24272F;
+  --ac-secondary: #C7CFDB;
+  --ac-disabled: #A0A8B6;
+  --ac-selected: #243962;
+  --ac-success: #79DF9F;
+  --ac-warning: #FFC487;
+  --ac-error: #FF9C9A;
+  --fog: #030D18;
+  --navy: #0C1529;
+  --frame: #4C6689;
+  --ac-twin: #252941;
+  --ac-bim: #21362F;
+  --ac-campus: #182D3B;
+  --ac-coffee: #3A2D23;
+  --ac-orbit: #B7AAFF;
+  --ac-grove: #79DF9F;
+  --ac-atlas: #82CDFF;
+  --ac-crema: #FFB677;
+  color-scheme: dark;
+  --bridge: url("bridge-night.webp");
+  --ac-shadow: 0 12px 30px #0004, 0 2px 5px #0002;
+  --scrim: #000b;
+}
+
+:root {
+  --ac-primary-text: var(--ac-ink);
+  --ac-secondary-text: var(--ac-secondary);
+  --ac-muted-text: var(--ac-muted);
+  --ac-accent-subtle: var(--ac-tint);
+  --ac-border: var(--ac-edge);
+  --ac-divider: var(--ac-line);
+  --plate-ink: var(--ac-ink);
+}
+.p0 { --plate: var(--ac-twin); --chapter: var(--ac-orbit); --plate-ink: #F1F8FD }
+.p1 { --plate: var(--ac-bim); --chapter: var(--ac-grove) }
+.p2 { --plate: var(--ac-campus); --chapter: var(--ac-atlas) }
+.p3 { --plate: var(--ac-coffee); --chapter: var(--ac-crema) }
